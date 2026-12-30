@@ -1,4 +1,3 @@
-# docker-assignment
 # Love Calculator – Docker Assignment
 
 ## 1. Application Description
