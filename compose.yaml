@@ -1,0 +1,16 @@
+
+services:
+  web:
+    build: .
+    image: love-calculator:latest
+    ports:
+      - "5001:5001"
+    environment:
+      DATABASE_PATH: /app/data/love_calculator.db
+    volumes:
+      - love-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  love-data:
+    external: true
